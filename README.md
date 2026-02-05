@@ -1,16 +1,21 @@
 ## Hi there 👋
+Agriculture meets data.
 
-<!--
-**Tats-Sketch/Tats-Sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Data Science and Engineering student with a background in Agriculture Informatics. I love leveraging tech to boost agricultural productivity and sustainability.
 
-Here are some ideas to get you started:
+🔭 I’m currently working on agric data analytics project and smart farming tools.
+🌱 I’m currently learning machine learning for agric predictions for example yield predictions etc.
+👯 I’m looking to collaborate on open_source agriculture data platforms.
+🤔 I’m looking for help with advanced tools that can help improve the agric industry.
+💬 Ask me about agric informatics or sustainable tech' 
+📫 How to reach me: tatsmutyasira8@gmail.com, www.linkedin.com/in/racheal-mutyasira-agricinformatics
+Pronouns: her
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚡ **Fun fact:** I traded city streets for farm fields and now i'm merging agriculture with tech to make farming smarter.
+## Skills
+- Data Science, Machine Learning
+- Python
+- Agri-Informatics
+## Learning
+Data Science and Engineering
+DataCamp: https://www.datacamp.com/portfolio/tatsmutyasira8
